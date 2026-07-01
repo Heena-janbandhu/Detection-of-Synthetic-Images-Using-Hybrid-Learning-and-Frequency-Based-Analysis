@@ -1,0 +1,12 @@
+{
+  "name": "synthetic-image-detector",
+  "version": "1.0.0",
+  "description": "Detect synthetic images using hybrid learning and frequency-based analysis",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "devDependencies": {
+    "vercel": "latest"
+  }
+}
